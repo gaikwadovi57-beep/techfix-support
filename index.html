@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechFix Support - Practical IT technical support for Windows, hardware, software, networking, product setup, and remote assistance.">
+  <meta name="keywords" content="IT Support, Technical Support, Windows Troubleshooting, Hardware Support, Software Troubleshooting, Network Troubleshooting, Product Support, Remote Technical Support">
+  <title>TechFix Support | IT Technical Support & Troubleshooting</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" type="image/svg+xml" href="favicon.svg">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="status-badge-inline">
+        <span class="status-dot"></span>
+        <span>Helpdesk Status: <strong>Online Support • Available by Request</strong></span>
+      </div>
+      <div class="top-bar-contact">
+        <a href="mailto:support@yourcompany.com" class="top-bar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          support@yourcompany.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo" aria-label="TechFix Support Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+            <line x1="6" y1="6" x2="6.01" y2="6"></line>
+            <line x1="6" y1="18" x2="6.01" y2="18"></line>
+          </svg>
+        </div>
+        <span>TechFix <span class="brand-highlight">Support</span></span>
+      </a>
+
+      <!-- Desktop & Mobile Nav Menu -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="btn btn-primary nav-mobile-cta">Get Support</a>
+      </nav>
+
+      <!-- Nav Actions (Desktop CTA & Mobile Toggle) -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-desktop-cta">Get Support</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Left Column -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span>Practical Technical Assistance</span>
+          </div>
+          <h1 class="hero-title">
+            Reliable <span class="highlight">IT & Technical Support</span> For Your Everyday Tech Needs.
+          </h1>
+          <p class="hero-desc">
+            Having trouble with a sluggish computer, Wi-Fi connectivity, printer setups, or software crashes? TechFix Support offers clear diagnostics, honest guidance, and remote troubleshooting to get your devices running smoothly again.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              Request Technical Support
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#services" class="btn btn-secondary btn-lg">Explore Services</a>
+          </div>
+
+          <!-- Key Practical Benefits Row -->
+          <div class="hero-features-row">
+            <div class="hero-feature-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Remote Screen-Share Help</span>
+            </div>
+            <div class="hero-feature-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Step-by-Step Guidance</span>
+            </div>
+            <div class="hero-feature-pill">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Transparent Rates</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Interactive Support Cost & Time Estimator -->
+        <div class="hero-card-wrapper">
+          <div class="hero-calculator-card" id="quick-estimator">
+            <div class="calc-header">
+              <div>
+                <h3>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"></rect><line x1="8" y1="6" x2="16" y2="6"></line><line x1="16" y1="14" x2="16" y2="14.01"></line><line x1="12" y1="14" x2="12" y2="14.01"></line><line x1="8" y1="14" x2="8" y2="14.01"></line><line x1="16" y1="18" x2="16" y2="18.01"></line><line x1="12" y1="18" x2="12" y2="18.01"></line><line x1="8" y1="18" x2="8" y2="18.01"></line></svg>
+                  Support Cost Estimator
+                </h3>
+                <p style="font-size: 0.8rem; color: var(--color-gray-500); margin-top: 0.2rem;">Quick estimate for standard troubleshooting</p>
+              </div>
+              <span class="calc-tag">Estimator</span>
+            </div>
+
+            <form id="estimator-form" onsubmit="return false;">
+              <div class="calc-form-group">
+                <label class="calc-label" for="calc-service-type">Service Required</label>
+                <select id="calc-service-type" class="calc-select">
+                  <option value="Windows Troubleshooting" data-base="35" data-hours="1">Windows Troubleshooting</option>
+                  <option value="Hardware Support" data-base="45" data-hours="2">Hardware Support</option>
+                  <option value="Software Troubleshooting" data-base="30" data-hours="1">Software Troubleshooting</option>
+                  <option value="Network Troubleshooting" data-base="40" data-hours="1">Network Troubleshooting</option>
+                  <option value="Product Support" data-base="25" data-hours="1">Product Support</option>
+                  <option value="Remote Technical Support" data-base="30" data-hours="1">Remote Technical Support</option>
+                </select>
+              </div>
+
+              <div class="calc-form-group">
+                <label class="calc-label" for="calc-device-count">Number of Devices: <strong id="device-count-display">1 Device</strong></label>
+                <input type="range" id="calc-device-count" class="calc-input" min="1" max="5" value="1" style="cursor: pointer; padding: 0.35rem;">
+              </div>
+
+              <div class="calc-form-group">
+                <label class="calc-label">Request Type</label>
+                <div class="calc-urgency-options">
+                  <button type="button" class="urgency-btn active" data-multiplier="1.0">Standard<br><span style="font-size:0.7rem; font-weight:400;">Normal Queue</span></button>
+                  <button type="button" class="urgency-btn" data-multiplier="1.25">Priority<br><span style="font-size:0.7rem; font-weight:400;">Next In Line</span></button>
+                </div>
+              </div>
+
+              <!-- Calculation Output Display -->
+              <div class="calc-summary-box">
+                <div class="calc-summary-row">
+                  <span class="calc-summary-label">Estimated Time:</span>
+                  <span class="calc-summary-value" id="calc-time-estimate">1 - 2 Hours</span>
+                </div>
+                <div class="calc-summary-row">
+                  <span class="calc-summary-label">Estimated Total:</span>
+                  <span class="calc-price-value" id="calc-total-price">$35</span>
+                </div>
+              </div>
+
+              <button type="button" id="btn-book-from-calc" class="btn btn-primary btn-block">
+                Apply Estimate to Support Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VALUE PILLARS BANNER -->
+    <section class="pillars-banner" aria-label="Support Highlights">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <div class="pillar-content">
+            <h4>System Diagnostics</h4>
+            <p>Accurate root-cause analysis for crashing apps and OS errors.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line></svg>
+          </div>
+          <div class="pillar-content">
+            <h4>Hardware Upgrades</h4>
+            <p>RAM, storage, component checks, and performance tune-ups.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path></svg>
+          </div>
+          <div class="pillar-content">
+            <h4>Network Setup</h4>
+            <p>Wi-Fi range troubleshooting, routers, and printer sharing.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <div class="pillar-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <div class="pillar-content">
+            <h4>Friendly Assistance</h4>
+            <p>Clear communication without confusing technical jargon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES SECTION (6 MAIN SERVICES) -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Core Capabilities</span>
+          <h2 class="section-title">Technical Support Services</h2>
+          <p class="section-subtitle">
+            Focused IT solutions designed to resolve everyday computer glitches, hardware problems, and network slowdowns quickly and effectively.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="services-filter" role="tablist">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Services</button>
+          <button class="filter-btn" data-filter="troubleshooting" role="tab" aria-selected="false">Troubleshooting</button>
+          <button class="filter-btn" data-filter="hardware-network" role="tab" aria-selected="false">Hardware & Network</button>
+          <button class="filter-btn" data-filter="remote-product" role="tab" aria-selected="false">Remote & Product</button>
+        </div>
+
+        <!-- Services Grid (6 Core Services) -->
+        <div class="services-grid" id="services-grid">
+          
+          <!-- 1. Windows Troubleshooting -->
+          <article class="service-card" data-category="troubleshooting">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="3" y1="12" x2="21" y2="12"></line></svg>
+              </div>
+              <h3 class="service-title">Windows Troubleshooting</h3>
+              <p class="service-desc">
+                Resolve blue screen crashes (BSOD), boot loops, slow startup, Windows Update failures, corrupted system files, and device driver conflicts.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>BSOD & Startup Crash Analysis</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Windows 10/11 Performance Tuning</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Driver Updates & File Repair</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Windows Troubleshooting">
+              Request Windows Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 2. Hardware Support -->
+          <article class="service-card" data-category="hardware-network">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line></svg>
+              </div>
+              <h3 class="service-title">Hardware Support</h3>
+              <p class="service-desc">
+                Diagnosis and recommendations for failing computer components, RAM and SSD upgrades, overheating issues, power supply problems, and peripheral devices.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>RAM & NVMe SSD Storage Upgrades</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Component Health & Thermal Testing</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Power, Monitor & Peripheral Checks</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Hardware Support">
+              Request Hardware Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 3. Software Troubleshooting -->
+          <article class="service-card" data-category="troubleshooting">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              </div>
+              <h3 class="service-title">Software Troubleshooting</h3>
+              <p class="service-desc">
+                Fix unresponsive applications, installation errors, browser issues, email client setup (Outlook, Thunderbird), and general software glitches.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Application Crashes & Error Codes</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Email Client Configuration & Syncing</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Software Installation & Clean Removal</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Software Troubleshooting">
+              Request Software Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 4. Network Troubleshooting -->
+          <article class="service-card" data-category="hardware-network">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+              </div>
+              <h3 class="service-title">Network Troubleshooting</h3>
+              <p class="service-desc">
+                Troubleshoot frequent Wi-Fi disconnects, slow local network speeds, router and modem configuration, and network printer sharing issues.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Wi-Fi Signal & Stability Diagnostics</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Router Setup & DNS Configuration</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Network Printer & Folder Sharing</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Network Troubleshooting">
+              Request Network Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 5. Product Support -->
+          <article class="service-card" data-category="remote-product">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              </div>
+              <h3 class="service-title">Product Support</h3>
+              <p class="service-desc">
+                Guidance and setup assistance for newly purchased laptops, desktop PCs, external backup drives, webcams, and wireless peripherals.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>New PC / Laptop Initial Setup</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Printer, Scanner & Peripheral Config</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Backup Drive Configuration</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Product Support">
+              Request Product Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+          <!-- 6. Remote Technical Support -->
+          <article class="service-card" data-category="remote-product">
+            <div>
+              <div class="service-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <h3 class="service-title">Remote Technical Support</h3>
+              <p class="service-desc">
+                Safe, user-authorized screen-sharing sessions to diagnose and fix software issues, clean unwanted malware, and configure settings without an on-site visit.
+              </p>
+              <div class="service-features">
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>One-Click Screen Sharing</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Live Interactive Diagnostics</span>
+                </div>
+                <div class="service-feature-item">
+                  <svg class="service-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Guided Step-by-Step Walkthroughs</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="service-link" data-prefill="Remote Technical Support">
+              Request Remote Support
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HOW IT WORKS WORKFLOW -->
+    <section class="workflow-section" aria-label="Support Process">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">How It Works</span>
+          <h2 class="section-title">Simple 4-Step Support Process</h2>
+          <p class="section-subtitle">How we help you go from a technical problem to a working solution.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <div class="workflow-step">
+            <div class="step-number">1</div>
+            <h3 class="step-title">Submit a Request</h3>
+            <p class="step-desc">Describe your issue or choose a service through our quick online support form.</p>
+          </div>
+
+          <div class="workflow-step">
+            <div class="step-number">2</div>
+            <h3 class="step-title">Initial Diagnostic</h3>
+            <p class="step-desc">We review your problem details and determine the best approach to resolve it.</p>
+          </div>
+
+          <div class="workflow-step">
+            <div class="step-number">3</div>
+            <h3 class="step-title">Troubleshooting & Fix</h3>
+            <p class="step-desc">We apply the necessary repair via secure remote session or guided instructions.</p>
+          </div>
+
+          <div class="workflow-step">
+            <div class="step-number">4</div>
+            <h3 class="step-title">Testing & Verification</h3>
+            <p class="step-desc">We verify that everything works properly and share tips to prevent future issues.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT SECTION -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <!-- Visual Column -->
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <span class="section-tag" style="background: rgba(2,132,199,0.18); color: #38bdf8; border-color: rgba(56,189,248,0.3);">Why Choose Us</span>
+            <h3 style="font-size: 1.75rem; font-weight: 800; margin-bottom: 0.85rem; color: #ffffff;">Practical IT Support Focused on Problem Solving</h3>
+            <p style="color: var(--color-gray-300); font-size: 0.925rem; line-height: 1.6;">
+              TechFix Support is dedicated to helping individuals, remote workers, and small workspaces keep their technology dependable. We prioritize clarity, patience, and transparent solutions.
+            </p>
+
+            <div class="about-pillars-grid">
+              <div class="about-pillar-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                  Clear Explanations
+                </h5>
+                <p>Simple language without unnecessary jargon.</p>
+              </div>
+
+              <div class="about-pillar-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  Privacy Respected
+                </h5>
+                <p>Full screen visibility during remote sessions.</p>
+              </div>
+
+              <div class="about-pillar-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                  Upfront Pricing
+                </h5>
+                <p>No unexpected hidden charges or lock-in.</p>
+              </div>
+
+              <div class="about-pillar-box">
+                <h5>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  Available Online
+                </h5>
+                <p>Flexible support request handling.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text Column -->
+        <div class="about-text-col">
+          <span class="section-tag">About TechFix Support</span>
+          <h2 class="section-title">Dedicated to Solving Your Everyday Tech Roadblocks</h2>
+          <p class="about-lead">
+            We make computer troubleshooting accessible, straightforward, and reliable.
+          </p>
+          <p class="about-paragraph">
+            Technology is central to daily life and work, but dealing with unexpected crashes, connectivity loss, or hardware slowdowns can be frustrating. TechFix Support was created to provide friendly, methodical technical assistance when things go wrong.
+          </p>
+          <p class="about-paragraph">
+            Whether you need assistance setting up a new workstation, fixing an operating system error, or improving your home network, we focus on identifying the root cause and guiding you to a long-lasting fix.
+          </p>
+
+          <div class="about-checklist">
+            <div class="about-check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Windows 10 / 11 Support</span>
+            </div>
+            <div class="about-check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Hardware Diagnostic Guidance</span>
+            </div>
+            <div class="about-check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Wi-Fi & Router Configuration</span>
+            </div>
+            <div class="about-check-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Software Installation & Repair</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">
+            Contact Our Support Desk
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. REVIEWS & TESTIMONIALS SECTION -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">User Experiences</span>
+          <h2 class="section-title">What People Say About Our Support</h2>
+          <p class="section-subtitle">Real feedback from clients who received help with computer repairs, software bugs, and networking.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1 -->
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "My laptop was taking almost 5 minutes to boot and kept crashing with blue screens. TechFix helped me clone to an SSD and cleanly resolve driver conflicts. Now it boots in under 15 seconds!"
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar">MR</div>
+              <div class="author-info">
+                <h4>Marcus R.</h4>
+                <p>Remote Freelancer</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "We had constant Wi-Fi disconnects on our home office floor. They walked us through channel frequency changes and mesh placement. The connection has been solid ever since."
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar" style="background-color: var(--color-primary-dark);">SJ</div>
+              <div class="author-info">
+                <h4>Sarah J.</h4>
+                <p>Home Office User</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+              <p class="review-text">
+                "The remote session was very smooth and easy to follow. They helped configure my email client and removed persistent browser pop-ups quickly. Great communication."
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="author-avatar" style="background-color: #059669;">DL</div>
+              <div class="author-info">
+                <h4>David L.</h4>
+                <p>Small Studio Owner</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FREQUENTLY ASKED QUESTIONS (FAQ) -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Help & Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Common questions regarding our troubleshooting process, remote sessions, and services.</p>
+        </div>
+
+        <div class="faq-wrapper">
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              <span>How does remote technical support work?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer" style="max-height: 200px;">
+              With your permission, we connect to your screen using standard screen-sharing software. You can see everything taking place on your desktop and can disconnect or pause the session at any moment.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What information should I include when submitting a request?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Please include your device type (laptop, desktop, router), operating system (e.g., Windows 10 or 11), any exact error messages you see, and a brief description of when the issue started.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can you help advise on hardware component upgrades?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Yes! We can inspect your current system specs, determine if your motherboard and CPU support RAM or SSD upgrades, and advise you on compatible, budget-friendly parts.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How quickly will I receive a response?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq-answer">
+              Support requests are reviewed regularly as they come in. You will receive an initial email reply with diagnostic next steps.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT & SUPPORT FORM SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        
+        <!-- Left: Contact Details -->
+        <div class="contact-info-col">
+          <span class="section-tag">Get in Touch</span>
+          <h3>Ready To Get Your Tech Sorted?</h3>
+          <p>
+            Submit your troubleshooting request below with a description of the issue. We will review your details and get back to you promptly.
+          </p>
+
+          <div class="contact-cards-list">
+            <!-- Email Card -->
+            <div class="contact-card-item">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-card-details">
+                <h4>Email Support</h4>
+                <p>For general inquiries and support requests</p>
+                <a href="mailto:support@yourcompany.com">support@yourcompany.com</a>
+              </div>
+            </div>
+
+            <!-- Availability Card -->
+            <div class="contact-card-item">
+              <div class="contact-card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div class="contact-card-details">
+                <h4>Support Availability</h4>
+                <p><strong>Online Support • Available by Request</strong></p>
+                <p style="color: var(--color-gray-500); font-size: 0.8rem;">Submit your request online anytime</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Support Request Form -->
+        <div class="ticket-form-wrapper">
+          <h3>Create Support Request</h3>
+          <p>Provide your issue details below to generate a tracking ticket.</p>
+
+          <!-- In-Form Success Message Alert (Shown on submission) -->
+          <div id="form-success-alert" class="form-success-alert" style="display: none;" role="alert">
+            <div class="form-success-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <div>
+              <h4 style="font-size: 0.95rem; font-weight: 700; color: var(--color-success); margin-bottom: 0.2rem;">Support request submitted successfully.</h4>
+              <p style="font-size: 0.85rem; color: var(--color-gray-700); margin: 0;">Generated Ticket Number: <strong id="form-success-ticket-id" style="font-family: var(--font-mono); color: var(--color-heading);">#TF-00000</strong></p>
+            </div>
+          </div>
+
+          <form id="support-ticket-form">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="ticket-name">Full Name *</label>
+                <input type="text" id="ticket-name" class="form-input" placeholder="e.g. Alex Johnson" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ticket-email">Email Address *</label>
+                <input type="email" id="ticket-email" class="form-input" placeholder="e.g. alex@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="ticket-service">Service Needed *</label>
+                <select id="ticket-service" class="form-select" required>
+                  <option value="" disabled selected>Select an IT service...</option>
+                  <option value="Windows Troubleshooting">Windows Troubleshooting</option>
+                  <option value="Hardware Support">Hardware Support</option>
+                  <option value="Software Troubleshooting">Software Troubleshooting</option>
+                  <option value="Network Troubleshooting">Network Troubleshooting</option>
+                  <option value="Product Support">Product Support</option>
+                  <option value="Remote Technical Support">Remote Technical Support</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ticket-os">Operating System</label>
+                <select id="ticket-os" class="form-select">
+                  <option value="Windows 11">Windows 11</option>
+                  <option value="Windows 10">Windows 10</option>
+                  <option value="macOS">macOS</option>
+                  <option value="Other / Network Device">Other / Network Device</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="ticket-message">Describe the Issue *</label>
+              <textarea id="ticket-message" class="form-textarea" placeholder="Please describe what happens, any error messages, and what device you are using..." required></textarea>
+            </div>
+
+            <label class="form-checkbox-label">
+              <input type="checkbox" id="ticket-consent" required checked>
+              <span>I agree to be contacted by email regarding this support request.</span>
+            </label>
+
+            <button type="submit" id="btn-submit-ticket" class="btn btn-primary btn-block btn-lg">
+              Submit Support Request
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. HELP CALLOUT BANNER -->
+    <section class="cta-banner" aria-label="Support Banner">
+      <div class="container cta-banner-inner">
+        <div class="cta-content">
+          <span class="section-tag" style="background: rgba(2,132,199,0.2); color: #38bdf8; border-color: rgba(56,189,248,0.3);">Need Assistance?</span>
+          <h3>Have Questions Before Submitting?</h3>
+          <p>Send us an email with your technical questions and we will help you find the best solution for your setup.</p>
+        </div>
+        <div>
+          <a href="#contact" class="btn btn-primary btn-lg">Contact Support</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      
+      <!-- Brand & Summary -->
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <div class="brand-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+          </div>
+          <span>TechFix <span class="brand-highlight">Support</span></span>
+        </a>
+        <p class="footer-desc">
+          Practical IT technical support providing diagnosis, hardware guidance, software troubleshooting, and remote assistance.
+        </p>
+      </div>
+
+      <!-- Quick Nav Links -->
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <div class="footer-links">
+          <a href="#home" class="footer-link">Home</a>
+          <a href="#services" class="footer-link">Services</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#reviews" class="footer-link">Reviews</a>
+          <a href="#faq" class="footer-link">FAQ</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+
+      <!-- Core Services -->
+      <div class="footer-col">
+        <h4>Services</h4>
+        <div class="footer-links">
+          <a href="#services" class="footer-link">Windows Troubleshooting</a>
+          <a href="#services" class="footer-link">Hardware Support</a>
+          <a href="#services" class="footer-link">Software Troubleshooting</a>
+          <a href="#services" class="footer-link">Network Troubleshooting</a>
+          <a href="#services" class="footer-link">Product Support</a>
+          <a href="#services" class="footer-link">Remote Technical Support</a>
+        </div>
+      </div>
+
+      <!-- Availability Info -->
+      <div class="footer-col">
+        <h4>Availability</h4>
+        <div class="footer-hours-box">
+          <div class="hours-row">
+            <span>Status:</span>
+            <span style="color: var(--color-success); font-weight: 700;">● Active</span>
+          </div>
+          <div class="hours-row" style="margin-top: 0.4rem; padding-top: 0.4rem; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+            <span style="color: var(--color-gray-300);">Online Support • Available by Request</span>
+          </div>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 0.85rem; color: var(--color-gray-400);">
+          Email: <strong>support@yourcompany.com</strong>
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="container footer-bottom">
+      <p>© 2026 TechFix Support. Built for technical practice & portfolio demonstration.</p>
+      <div style="display: flex; gap: 1.5rem;">
+        <a href="#home" class="footer-link">Back to Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ticket Confirmation Dialog Modal -->
+  <div class="modal-overlay" id="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-icon-success">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h3 id="modal-title" style="font-size: 1.4rem; font-weight: 800; color: var(--color-heading); margin-bottom: 0.4rem;">Support Request Received!</h3>
+      <p style="font-size: 0.9rem; color: var(--color-gray-600);">
+        Your support request has been logged. We will review the details and get in touch with you.
+      </p>
+
+      <div class="modal-ticket-badge" id="modal-ticket-id">
+        <span>Request ID:</span>
+        <strong id="generated-ticket-number">#TF-84920</strong>
+      </div>
+
+      <div style="text-align: left; background-color: var(--color-gray-50); border: 1px solid var(--color-gray-200); border-radius: var(--radius-md); padding: 0.9rem; margin-bottom: 1.25rem; font-size: 0.85rem;">
+        <p style="margin-bottom: 0.25rem;"><strong>Name:</strong> <span id="modal-client-name">-</span></p>
+        <p style="margin-bottom: 0.25rem;"><strong>Service:</strong> <span id="modal-client-service">-</span></p>
+        <p><strong>Status:</strong> <span style="color: var(--color-success); font-weight: 700;">In Queue for Review</span></p>
+      </div>
+
+      <div style="display: flex; gap: 0.75rem;">
+        <button type="button" id="btn-copy-ticket" class="btn btn-secondary btn-block">Copy Request ID</button>
+        <button type="button" id="btn-close-modal" class="btn btn-primary btn-block">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Alert Notifications Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
